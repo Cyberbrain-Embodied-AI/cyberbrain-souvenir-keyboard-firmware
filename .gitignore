@@ -1,0 +1,16 @@
+*.hex
+*.ihx
+*.rel
+*.lst
+*.asm
+*.map
+*.mem
+*.rst
+*.lk
+*.sym
+*.adb
+*.cdb
+test_keyboard
+test_keyboard.exe
+__pycache__/
+.DS_Store
