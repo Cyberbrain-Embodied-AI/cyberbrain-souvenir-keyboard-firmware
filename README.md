@@ -1,6 +1,14 @@
-# CyberBrain 3K firmware
+# CyberBrain 3-Key Souvenir Keyboard
 
-Version 1.3 for the CyberBrain 3K R3.2 three-key USB keyboard, based on the WCH CH552G. This repository contains the device firmware, build script and host tests. It does not include the web configurator, board files or enclosure.
+**Company souvenir · Not for sale**
+
+CyberBrain gives away this three-key USB keyboard with a 3D-printed case as a keepsake. The physical keyboard is not offered for sale. No third-party sponsorship or endorsement is implied.
+
+The firmware is open source under the [MIT license](LICENSE). The giveaway status applies to the hardware and does not restrict commercial use of the code. The license grants no rights to third-party logos or keycap artwork.
+
+## Firmware 1.3
+
+This firmware targets the R3.2 board with a WCH CH552G microcontroller. Existing boards appear as **CyberBrain 3K** over USB. “3K” means three keys. This repository contains the firmware, build script and host tests. It does not include the web configurator, board files or enclosure.
 
 ## How it works
 
