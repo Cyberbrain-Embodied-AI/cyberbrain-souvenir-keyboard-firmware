@@ -10,9 +10,13 @@ The firmware is open source under the [MIT license](LICENSE). The giveaway statu
 
 [PCB layout](hardware/CyberBrain-3K-R3.2.kicad_pcb) · [Schematic PDF](hardware/schematic.pdf) · [Editable schematic](hardware/CyberBrain-3K-R3.2.kicad_sch) · [KiCad project and hardware license](hardware/)
 
+## Print a custom case
+
+Start with the [square frame](hardware/enclosure/square.3mf) or the [compact frame](hardware/enclosure/compact.3mf). Each has a removable base and a shell with the R3.2 board supports, key opening and USB-C exit. The [case guide and CAD agent prompt](hardware/enclosure/) show how to change the outside while preserving the fit.
+
 ## Firmware 1.3
 
-This firmware targets the R3.2 board with a WCH CH552G microcontroller. Existing boards appear as **CyberBrain 3K** over USB. “3K” means three keys. The repository includes the circuit design, firmware, build script and host tests. The web configurator and enclosure are separate.
+This firmware targets the R3.2 board with a WCH CH552G microcontroller. Existing boards appear as **CyberBrain 3K** over USB. “3K” means three keys. The repository includes the circuit design, firmware, build script and host tests. The web configurator is separate.
 
 ## How it works
 
@@ -57,7 +61,7 @@ The switch inputs are P1.6, P1.5 and P1.4, from left to right. Only use this bui
 
 ## Licenses
 
-- Firmware, build script and tests · [MIT](LICENSE)
-- R3.2 board design and schematic · [CERN-OHL-S-2.0](hardware/LICENSE)
+- Firmware, firmware build script and tests · [MIT](LICENSE)
+- R3.2 board, schematic and enclosure kit · [CERN-OHL-S-2.0](hardware/LICENSE)
 
 CyberBrain retains its trademark rights. The licenses do not grant permission to present a derivative as an official CyberBrain product.
