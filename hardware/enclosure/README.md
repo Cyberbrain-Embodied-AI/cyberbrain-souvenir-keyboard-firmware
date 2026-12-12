@@ -1,5 +1,9 @@
 # Make a case for the CyberBrain three-key keyboard
 
+**Rounded cases** · The [R09 inset kit](inset/) keeps the entire perimeter on the shell and lets you reuse one base across different shapes. Use its own cutter and assembly instructions.
+
+## D39 square and compact frames
+
 Keep the inside of the D39 fruit crate case and design your own outside. Start with the **square** if you want space for a sculpture, or print the **compact** pair first to check your printer’s fit.
 
 | Model | Footprint | Both parts on one plate | Separate parts in assembly coordinates |

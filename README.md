@@ -12,7 +12,9 @@ The firmware is open source under the [MIT license](LICENSE). The giveaway statu
 
 ## Print a custom case
 
-Start with the [square frame](hardware/enclosure/square.3mf) or the [compact frame](hardware/enclosure/compact.3mf). Each has a removable base and a shell with the R3.2 board supports, key opening and USB-C exit. The [case guide and CAD agent prompt](hardware/enclosure/) show how to change the outside while preserving the fit.
+For a rounded case, use the **[R09 inset base and shell kit](hardware/enclosure/inset/)**. Six shell designs share one base. The kit includes a printable blank, a cavity cutter and a step-by-step fit check.
+
+For a flat-sided case, start with the [square frame](hardware/enclosure/square.3mf) or the [compact frame](hardware/enclosure/compact.3mf). Each has a removable base and a shell with the R3.2 board supports, key opening and USB-C exit. The [case guide and CAD agent prompt](hardware/enclosure/) show how to change the outside while preserving the fit.
 
 ## Firmware 1.3
 
