@@ -6,9 +6,13 @@ CyberBrain gives away this three-key USB keyboard with a 3D-printed case as a ke
 
 The firmware is open source under the [MIT license](LICENSE). The giveaway status applies to the hardware and does not restrict commercial use of the code. The license grants no rights to third-party logos or keycap artwork.
 
+[![CyberBrain R3.2 PCB with the switch side on the left and the component side on the right](hardware/board.png)](hardware/board.png)
+
+[PCB layout](hardware/CyberBrain-3K-R3.2.kicad_pcb) · [Schematic PDF](hardware/schematic.pdf) · [Editable schematic](hardware/CyberBrain-3K-R3.2.kicad_sch) · [KiCad project and hardware license](hardware/)
+
 ## Firmware 1.3
 
-This firmware targets the R3.2 board with a WCH CH552G microcontroller. Existing boards appear as **CyberBrain 3K** over USB. “3K” means three keys. This repository contains the firmware, build script and host tests. It does not include the web configurator, board files or enclosure.
+This firmware targets the R3.2 board with a WCH CH552G microcontroller. Existing boards appear as **CyberBrain 3K** over USB. “3K” means three keys. The repository includes the circuit design, firmware, build script and host tests. The web configurator and enclosure are separate.
 
 ## How it works
 
@@ -51,6 +55,9 @@ For 0x25, send the format byte 2, the revision read from the device, three modif
 
 The switch inputs are P1.6, P1.5 and P1.4, from left to right. Only use this build on the matching board. A matching CH552 chip alone is insufficient to establish compatibility.
 
-## License
+## Licenses
 
-[MIT](LICENSE)
+- Firmware, build script and tests · [MIT](LICENSE)
+- R3.2 board design and schematic · [CERN-OHL-S-2.0](hardware/LICENSE)
+
+CyberBrain retains its trademark rights. The licenses do not grant permission to present a derivative as an official CyberBrain product.
